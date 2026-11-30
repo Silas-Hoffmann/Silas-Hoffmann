@@ -27,7 +27,7 @@
 
 <h4>Ambientes de Desenvolvimento</h4>
 <div>
-    <a><img src="https://skillicons.dev/icons?i=windows,linux,vscode,eclipse,idea,vim" alt="Development Environments and OS" /></a>
+    <a><img src="https://skillicons.dev/icons?i=windows,linux,arch,vscode,eclipse,idea,vim" alt="Development Environments and OS" /></a>
 </div>
 
 <h4>Design & Outras Tecnologias</h4>
