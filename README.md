@@ -3,22 +3,28 @@
 <h3>Languages and Technologies</h3>
 
 <h4>Languages</h4>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts" alt="Languages" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=c,cpp,java,javascript,typescript&perline=15&radius=60)
 
 <h4>Front-end</h4>
-<img src="https://skillicons.dev/icons?i=html,css,react,vue,tailwind,bootstrap,vite" alt="Front-end" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=html,css3,reactjs,vuejs,vuetify,tailwindcss,bootstrap,vite&perline=15&radius=60)
 
 <h4>Back-end, Database & Bots</h4>
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,bots" alt="Back-end, Database and Bots" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=nodejs,postgresql,discordbots&perline=15&radius=60)
 
 <h4>DevOps, Cloud & Build</h4>
-<img src="https://skillicons.dev/icons?i=docker,azure,git,github,maven,npm" alt="DevOps, Cloud and Build" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=docker,azure,git,github,apachemaven,npm&perline=15&radius=60)
 
 <h4>Development Systems</h4>
-<img src="https://skillicons.dev/icons?i=linux,arch,windows,vscode,idea,eclipse,vim" alt="Operating Systems, Editors and IDEs" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=fedora,archlinux,windows,visualstudiocode,intellijidea,eclipseide,vim,googleantigravity&perline=15&radius=60)
 
 <h4>Documentation, Design & Others</h4>
-<img src="https://skillicons.dev/icons?i=md,latex,obsidian,figma,codepen,postman,arduino" alt="Documentation, Design and Others" />
+
+![Skill Icons](https://skills.syvixor.com/api/icons?i=markdown,latex,obsidian,figma,storybook,postman,arduino&perline=15&radius=60)
 
 <br/>
 
