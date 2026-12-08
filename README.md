@@ -24,7 +24,7 @@
 <img src="https://skills.syvixor.com/api/icons?i=nodejs,postgresql,discordbots&perline=15&radius=60" alt="Back-end, Database and Bots" />
 
 <h4>DevOps, Cloud & Build</h4>
-<img src="https://skills.syvixor.com/api/icons?i=docker,azure,git,github,apachemaven,npm&perline=15&radius=60" alt="DevOps, Cloud and Build" />
+<img src="https://skills.syvixor.com/api/icons?i=docker,azure,git,github,apachemaven,springboot,npm&perline=15&radius=60" alt="DevOps, Cloud and Build" />
 
 <h4>Development Systems</h4>
 <img src="https://skills.syvixor.com/api/icons?i=fedora,archlinux,windows,visualstudiocode,intellijidea,eclipseide,vim,googleantigravity&perline=15&radius=60" alt="Operating Systems, Editors and IDEs" />
